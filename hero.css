@@ -1,0 +1,54 @@
+#hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 0 80px;
+  background: linear-gradient(135deg,#fefefe,#dfe7f5);
+  position: relative;
+}
+
+.hero__content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero__content p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.hero__btn {
+  padding: 12px 25px;
+  font-size: 14px;
+  border: 1px solid #2c98f0;
+  color: #2c98f0;
+  background: transparent;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.hero__btn:hover {
+  background: #2c98f0;
+  color: #fff;
+}
+
+/* Hero image */
+.hero__illustration {
+  position: relative;
+}
+
+.hero__illustration img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+  transition: transform 0.5s ease;
+}
+
+.hero__illustration img:hover {
+  transform: scale(1.05) rotate(1deg);
+}

@@ -1,0 +1,53 @@
+.sidebar__hamburger {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+.sidebar__content {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 300px;
+  height: 100%;
+  background: #f2f3f7;
+  transition: all 0.5s ease;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar__content.active {
+  left: 0;
+}
+
+.sidebar__image {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.sidebar__list {
+  margin-top: 40px;
+  width: 100%;
+}
+
+.sidebar__list li {
+  list-style: none;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar__list li a {
+  color: #111;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.sidebar__list li a:hover {
+  color: #2c98f0;
+}

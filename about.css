@@ -1,0 +1,38 @@
+.about__description {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.about__box {
+  flex: 1 1 200px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.about__box i {
+  font-size: 30px;
+  color: #2c98f0;
+  margin-bottom: 15px;
+}
+
+.about__box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.about__box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 50px rgba(0,0,0,0.2);
+}
